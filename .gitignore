@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.env
+
+# Credenciales y secretos
+service_account_keys.json
+*.json
+
+# Build artifacts
+dist/
+build/
+*.spec
+*.log
+
+# Installers y releases (pesados)
+*.exe
+*.msi
+*.zip
+distribucion/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+Desktop.ini

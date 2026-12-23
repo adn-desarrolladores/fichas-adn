@@ -1,0 +1,9 @@
+Fichas ADN - Sin Illustrator (PDF) (Version 1.4)
+
+Esta version genera las fichas de vitrina en PDF (Ficha-{codigo}.pdf) y no necesita Adobe Illustrator instalado.
+
+Novedades de la version 1.4: al elegir la foto de portada, el selector se abre directamente en RED ADN (03. Arrendamientos para arriendo o 04. Ventas para venta). Al generar la ficha, el PDF se abre automaticamente en el visor predeterminado para imprimirlo.
+
+La generacion de fichas funciona sin configuracion adicional. Para el diagnostico de codigos con Google Sheets, agrega el archivo service_account_keys.json en la carpeta de instalacion (junto a FichasADN-SinIllustrator.exe), porque la clave no se incluye en el instalador.
+
+La instalacion es por usuario (no requiere permisos de administrador) y crea accesos directos en el Menu Inicio y, opcionalmente, en el Escritorio.

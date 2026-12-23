@@ -1,0 +1,10 @@
+venv
+ms-playwright
+__pycache__
+build
+SIS AUTOMATIZACION WORD
+main.spec
+credentials.json
+token.json
+service_account_keys.json
+dist

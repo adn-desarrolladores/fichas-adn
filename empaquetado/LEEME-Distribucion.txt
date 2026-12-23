@@ -1,0 +1,48 @@
+FICHAS ADN - ARCHIVOS DE DISTRIBUCION (Version 1.4)
+====================================================
+
+Novedades de la version 1.4
+---------------------------
+- "Sin Illustrator (PDF)": al elegir la foto de portada, el selector se abre
+  directamente en RED ADN (03. Arrendamientos si la propiedad es de arriendo,
+  04. Ventas si es de venta).
+- "Sin Illustrator (PDF)": al generar la ficha, el PDF se abre automaticamente
+  en el visor predeterminado para buscar la opcion de imprimir.
+
+Instaladores (recomendado)
+--------------------------
+- Instalador-FichasADN-ConIllustrator-v1.4.exe
+    Instala "Fichas ADN - Con Illustrator" por usuario (no pide administrador).
+    Requiere Adobe Illustrator instalado en el equipo.
+
+- Instalador-FichasADN-SinIllustrator-PDF-v1.4.exe
+    Instala "Fichas ADN - Sin Illustrator (PDF)" por usuario (no pide administrador).
+    No requiere Adobe Illustrator: genera Ficha-{codigo}.pdf.
+
+Ambos instaladores crean accesos directos en el Menu Inicio y en el Escritorio,
+y se pueden desinstalar desde Configuracion > Aplicaciones.
+
+Versiones portables (ZIP)
+-------------------------
+- FichasADN-ConIllustrator-v1.4-Portable.zip
+- FichasADN-SinIllustrator-PDF-v1.4-Portable.zip
+
+Descomprime el ZIP completo en una carpeta (por ejemplo, Mis documentos o una
+memoria USB), entra en la carpeta descomprimida y ejecuta el .exe. No hace falta
+instalar nada; no ejecutes el .exe directamente dentro del ZIP.
+
+Clave de Google Sheets (opcional)
+---------------------------------
+La generacion de fichas funciona sin ninguna clave. Solo el diagnostico de
+codigos contra Google Sheets necesita el archivo service_account_keys.json.
+Copia ese archivo en la misma carpeta que el .exe
+(FichasADN-ConIllustrator.exe o FichasADN-SinIllustrator.exe), tanto en la
+version instalada como en la portable. La clave NO se incluye en estos paquetes.
+
+Requisitos
+----------
+- Windows 10 u 11 de 64 bits.
+- "Con Illustrator" requiere Adobe Illustrator instalado.
+- "Sin Illustrator (PDF)" no requiere Illustrator.
+- "Sin Illustrator (PDF)" necesita la unidad de red RED ADN conectada para
+  elegir la foto de portada y un visor de PDF predeterminado para abrir la ficha.

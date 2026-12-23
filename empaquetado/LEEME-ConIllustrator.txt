@@ -1,0 +1,24 @@
+FICHAS ADN - CON ILLUSTRATOR (Version 1.4)
+===========================================
+
+Aplicacion de Arrendamientos del Norte para generar fichas de vitrina.
+
+REQUISITOS
+- Windows 10 u 11 de 64 bits.
+- Adobe Illustrator instalado (esta version usa Illustrator para generar la ficha .ai).
+
+COMO USAR
+1. Abre la aplicacion con el acceso directo "Fichas ADN - Con Illustrator".
+2. En la pestana de la ficha pega la URL de la propiedad, elige la foto de portada y la carpeta de destino.
+3. Pulsa "Generar ficha de vitrina" y espera a que termine.
+4. La ficha queda en la subcarpeta ARR {codigo} o VEN {codigo}, junto con el codigo QR y la portada.
+
+DIAGNOSTICO DE CODIGOS (GOOGLE SHEETS)
+- La generacion de fichas funciona sin configuracion adicional.
+- Para el diagnostico contra Google Sheets, copia el archivo service_account_keys.json en la misma carpeta que FichasADN-ConIllustrator.exe.
+- La clave no se incluye en este paquete por ser informacion confidencial.
+
+NOTAS
+- No borres ni muevas la carpeta _internal: contiene las plantillas, iconos y librerias necesarias.
+- Si la aplicacion no abre, ejecuta el .exe desde una terminal para ver el detalle del error.
+- En la version instalada puedes desinstalar desde Configuracion > Aplicaciones.

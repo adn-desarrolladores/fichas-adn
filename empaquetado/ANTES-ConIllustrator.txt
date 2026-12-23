@@ -1,0 +1,7 @@
+Fichas ADN - Con Illustrator (Version 1.4)
+
+Esta version genera las fichas de vitrina usando Adobe Illustrator, por lo que Illustrator debe estar instalado en el equipo.
+
+La generacion de fichas funciona sin configuracion adicional. Para el diagnostico de codigos con Google Sheets, agrega el archivo service_account_keys.json en la carpeta de instalacion (junto a FichasADN-ConIllustrator.exe), porque la clave no se incluye en el instalador.
+
+La instalacion es por usuario (no requiere permisos de administrador) y crea accesos directos en el Menu Inicio y, opcionalmente, en el Escritorio.
