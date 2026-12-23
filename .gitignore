@@ -21,6 +21,8 @@ build/
 *.msi
 *.zip
 distribucion/
+!distribucion/LEEME.txt
+!distribucion/SHA256SUMS.txt
 
 # IDE
 .vscode/
